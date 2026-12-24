@@ -3,7 +3,7 @@
 **Graduado em Análise e Desenvolvimento de Sistemas (IESB) · Sistemas para Internet (IFB)**  
 Brasília, DF
 
-[https://img.shields.io/badge/in-LinkedIn-18181B?style=flat-square&labelColor=0A66C2](https://img.shields.io/badge/in-LinkedIn-18181B?style=flat-square&labelColor=0A66C2)
+[![LinkedIn](https://img.shields.io/badge/in-LinkedIn-18181B?style=flat-square&labelColor=0A66C2)](https://www.linkedin.com/in/jose-ls)
 [![Email](https://img.shields.io/badge/sousajoselucas10@gmail.com-18181B?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:sousajoselucas10@gmail.com)
 
 Desenvolvimento e sustentação de sistemas, automação de rotinas, modelagem de bancos de dados e administração de ambientes Linux. Foco em soluções práticas, seguras e fáceis de manter, unindo base em engenharia de software, integrações via APIs e resolução de problemas técnicos.

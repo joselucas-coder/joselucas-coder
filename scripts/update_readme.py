@@ -74,11 +74,6 @@ def build_table(repos: list[dict]) -> str:
         updated = format_date(repo.get("pushed_at"))
         lines.append(f"| **[{name}]({url})** | {desc} | {stack} | {updated} |")
 
-    now_brt = datetime.now(BRT).strftime("%d/%m/%Y às %H:%M")
-    lines.append("")
-    lines.append(
-        f"<sub>Sincronizado automaticamente em {now_brt} (BRT) via Python + GitHub REST API.</sub>"
-    )
     return "\n".join(lines)
 
 

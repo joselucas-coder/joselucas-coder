@@ -45,15 +45,3 @@ Desenvolvimento e sustentação de sistemas, automação de rotinas, modelagem d
 
 <sub>Sincronizado automaticamente em 23/12/2026 às 23:41 (BRT) via Python + GitHub REST API.</sub>
 <!-- PROJECTS:END -->
-
-<details>
-<summary><sub>Como esta lista se atualiza automaticamente</sub></summary>
-
-<br>
-
-A tabela acima é mantida por uma automação própria construída sem dependências externas:
-1. Um workflow agendado no [GitHub Actions](.github/workflows/main.yml) executa o script [scripts/update_readme.py](scripts/update_readme.py) diariamente.
-2. O script consome a **GitHub REST API** (JSON), filtra os repositórios públicos ativos e formata descrições, tópicos e datas de atualização.
-3. Caso haja mudanças, o próprio workflow realiza o commit da tabela atualizada neste `README.md`.
-
-</details>

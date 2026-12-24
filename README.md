@@ -6,7 +6,7 @@ Brasília, DF
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/jose-ls)
 [![Email](https://img.shields.io/badge/sousajoselucas10@gmail.com-18181B?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:sousajoselucas10@gmail.com)
 
-Desenvolvimento e sustentação de sistemas, automação de rotinas, modelagem de bancos de dados e administração de ambientes Linux. Foco em soluções práticas, seguras e fáceis de manter — unindo base em engenharia de software, integrações via APIs e resolução de problemas técnicos.
+Desenvolvimento e sustentação de sistemas, automação de rotinas, modelagem de bancos de dados e administração de ambientes Linux. Foco em soluções práticas, seguras e fáceis de manter, unindo base em engenharia de software, integrações via APIs e resolução de problemas técnicos.
 
 ---
 

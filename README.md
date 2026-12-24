@@ -47,7 +47,7 @@ Desenvolvimento e sustentação de sistemas, automação de rotinas, modelagem d
 <!-- PROJECTS:END -->
 
 <details>
-<summary><sub>▸ Como esta lista se atualiza automaticamente</sub></summary>
+<summary><sub>Como esta lista se atualiza automaticamente</sub></summary>
 
 <br>
 

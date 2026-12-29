@@ -40,6 +40,7 @@ Desenvolvimento e sustentação de sistemas, automação de rotinas, modelagem d
 <!-- PROJECTS:START -->
 | Projeto | Descrição | Stack / Tópicos | Atualizado |
 | :--- | :--- | :--- | :---: |
+| **[portal-md3](https://github.com/joselucas-coder/portal-md3)** | Sem descrição cadastrada. | `TypeScript` | 29/12/2026 |
 | **[aluno-online-devops](https://github.com/joselucas-coder/aluno-online-devops)** | Aplicação web full-stack containerizada com Docker, banco de dados SQL, testes de API e pipeline CI/CD (GitHub Actions). | `ci-cd` `docker` `github-actions` `nodejs` | 11/06/2026 |
 | **[tdd-testes](https://github.com/joselucas-coder/tdd-testes)** | Projeto de testes automatizados aplicando TDD com JavaScript e Vitest. | `javascript` `tdd` `testing` `vitest` | 11/04/2026 |
 <!-- PROJECTS:END -->
